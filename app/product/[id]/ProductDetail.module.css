@@ -1,0 +1,154 @@
+.main {
+  min-height: 100vh;
+}
+
+.detailSection {
+  padding: 10rem 0 6rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5rem;
+  align-items: center;
+}
+
+.mainImage {
+  aspect-ratio: 1/1;
+  position: relative;
+  border: 1px solid var(--color-glass-border);
+  background: #151515;
+}
+
+.category {
+  color: var(--color-gold);
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+  font-size: 0.8rem;
+  margin-bottom: 1rem;
+  display: block;
+}
+
+.name {
+  font-size: 3.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.price {
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--color-gold);
+  margin-bottom: 2.5rem;
+}
+
+.description {
+  color: var(--color-text-muted);
+  line-height: 1.8;
+  margin-bottom: 2.5rem;
+  font-size: 1.1rem;
+}
+
+.benefits h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  color: #fff;
+}
+
+.benefits ul {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 3rem;
+}
+
+.benefits li {
+  color: var(--color-text-muted);
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.benefits li::before {
+  content: "✦";
+  color: var(--color-saffron);
+}
+
+.purchase {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.quantity {
+  display: flex;
+  align-items: center;
+  border: 1px solid var(--color-glass-border);
+  padding: 0.5rem 1rem;
+  gap: 1.5rem;
+}
+
+.quantity button {
+  background: none;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  font-size: 1.2rem;
+}
+
+.addBtn {
+  flex: 1;
+  background: var(--color-gold);
+  color: var(--color-bg);
+  border: none;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+}
+
+.addBtn:hover {
+  background: var(--color-gold-hover);
+}
+
+.whatsappBtn {
+  width: 100%;
+  background: transparent;
+  border: 1px solid #25D366;
+  color: #25D366;
+  padding: 1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  margin-bottom: 3rem;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+}
+
+.whatsappBtn:hover {
+  background: rgba(37, 211, 102, 0.05);
+}
+
+.extra {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  display: flex;
+  gap: 2rem;
+  border-top: 1px solid var(--color-glass-border);
+  padding-top: 1.5rem;
+}
+
+@media (max-width: 992px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 4rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .name {
+    font-size: 2.5rem;
+  }
+}

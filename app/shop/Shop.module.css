@@ -1,0 +1,93 @@
+.main {
+  min-height: 100vh;
+}
+
+.header {
+  padding: 10rem 0 4rem;
+  background: linear-gradient(to bottom, #050505, #0B0B0B);
+  text-align: center;
+}
+
+.title {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+}
+
+.desc {
+  color: var(--color-text-muted);
+  font-size: 1.1rem;
+}
+
+.shopSection {
+  padding-bottom: 8rem;
+}
+
+.controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid var(--color-glass-border);
+}
+
+.filters {
+  display: flex;
+  gap: 1rem;
+}
+
+.filterBtn {
+  background: transparent;
+  border: 1px solid var(--color-glass-border);
+  color: var(--color-text-muted);
+  padding: 0.6rem 1.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: var(--transition-smooth);
+}
+
+.filterBtn.active {
+  background: var(--color-gold);
+  color: var(--color-bg);
+  border-color: var(--color-gold);
+}
+
+.select {
+  background: transparent;
+  color: #fff;
+  border: 1px solid var(--color-glass-border);
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  outline: none;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+
+@media (max-width: 1200px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .controls {
+    flex-direction: column;
+    gap: 2rem;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
